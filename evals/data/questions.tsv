@@ -1,0 +1,100 @@
+p000	keyword	what does a staticmethod object get transformed into on class attribute reference
+p001	paraphrase	how do I build the fresh object through the parent and tweak it before handing it back
+p002	keyword	ways to create a file object besides open(), like os.popen or makefile
+p003	keyword	what types can the subscript be when the primary is a sequence
+p004	scenario	can I put a space between the r prefix and the opening quote of a string
+p005	keyword	precedence of membership tests and identity tests chaining left to right
+p006	paraphrase	why does counting from the end with a minus sign work on lists
+p007	scenario	SyntaxError using async for outside of a coroutine function
+p008	keyword	when is __missing__ called on a dict subclass
+p009	scenario	does hitting tab autocomplete variable names in pdb
+p010	scenario	what do the -> and >> markers mean in pdb source listing
+p011	scenario	hash of the same string is different every time I restart python
+p012	keyword	format type n LC_NUMERIC LC_CTYPE locale temporarily changed
+p013	paraphrase	why is a lazy number progression cheaper to store than the equivalent array of values
+p014	paraphrase	sharing raw memory between objects without copying
+p015	keyword	str.split maxsplit how many elements are returned
+p016	keyword	when are user-defined method objects created from a classmethod
+p017	scenario	traceback line number does not match the frame's line number
+p018	scenario	does returning True from __exit__ matter if the with block ended with a return statement
+p019	scenario	what happens if I raise a negative number to the power 0.5
+p020	keyword	range int membership constant time changed in version 3.2
+p021	scenario	ctrl-c handling after continue in pdb, how to stop pdb touching SIGINT
+p022	keyword	__objclass__ inspect module
+p024	keyword	annotation scopes yield await walrus not allowed
+p025	keyword	__buffer__ flags argument memoryview inspect.BufferFlags
+p026	paraphrase	everything in the language, even code, is represented as one kind of abstraction
+p027	keyword	__bytes__ special method return type
+p028	paraphrase	what turns an ordinary def into something that produces values lazily
+p030	scenario	why does my_list.reverse() give me None
+p031	paraphrase	which unicode characters count as blank space
+p032	keyword	global statement names resolved top-level namespace builtins searched
+p033	scenario	invalid errors argument to str.encode is not reported
+p034	scenario	what if the expression in my except clause itself throws
+p036	paraphrase	can reusing a variable trigger cleanup of the thing it used to point to
+p037	paraphrase	saying that a list holds only integers in a signature
+p038	scenario	I attached a function to an instance and self is not passed
+p039	keyword	arguments passed to __exit__ when the suite raises an exception
+p040	scenario	pdb show all breakpoints with hit counts
+p041	keyword	__slots__ dictionary per-attribute docstrings inspect.getdoc
+p042	paraphrase	how does the in operator work on a class that never implemented a containment hook
+p043	keyword	math.fmod sign of result versus x%y roundoff
+p044	scenario	if I delete a dict key and add it again where does it end up
+p045	keyword	is and is not operators object identity id()
+p046	keyword	str.format versus printf style formatting which is faster
+p048	scenario	can a variable name start with a digit
+p049	paraphrase	why can't I add two arithmetic progressions together or multiply one
+p050	scenario	can I use quotes and line breaks inside a triple quoted string without escaping
+p051	keyword	operator precedence table highest to lowest
+p052	keyword	x.f(1) equivalent to C.f(x, 1) __func__ __self__
+p053	keyword	complex number z.real z.imag read-only attributes
+p054	keyword	PYTHONNODEBUGRANGES no_debug_ranges column positions
+p055	paraphrase	human friendly text for an object that need not be runnable code
+p056	scenario	I set __len__ on the instance and len() still fails
+p058	keyword	__aiter__ __anext__ asynchronous iterable
+p059	scenario	what should __eq__ return when it does not know how to compare with the other type
+p061	scenario	sorting a list of sets gives weird results
+p062	scenario	why can't I use // or % on complex numbers
+p063	paraphrase	what happens to extremely long double underscore attributes after renaming
+p064	keyword	zero-width ranges start == end co_lines bytecode compiler
+p065	keyword	compare bytes with bytearray lexicographically
+p066	scenario	can I pass a dict with keys that are not valid identifiers using ** in a call
+p067	paraphrase	how does the no-argument parent lookup know which class it was written in
+p068	scenario	make a pdb breakpoint unconditional again
+p069	paraphrase	is the middle value computed twice in a double inequality
+p070	scenario	check whether a filename ends with any of several extensions
+p072	keyword	__init_subclass__ keyword arguments passed to the parent class
+p073	scenario	do two identical constants always share the same object in memory
+p075	keyword	sys.stdin sys.stdout sys.stderr io.TextIOBase text mode
+p079	paraphrase	difference between updating a value with the shorthand operator and writing it out in full
+p080	keyword	str.istitle uppercase characters follow uncased characters
+p081	keyword	range implements collections.abc.Sequence containment index lookup slicing
+p082	scenario	how do I write a tuple with just one element
+p083	paraphrase	what actually constructs a class when its definition finishes running
+p085	scenario	loop variable undefined after for loop over an empty list
+p086	keyword	Ellipsis singleton slicing
+p087	scenario	my original exception disappeared because finally raised another one
+p088	scenario	TypeError unhashable type after I defined __eq__
+p089	keyword	exec and compile inherit future statement
+p090	keyword	merge two dictionaries d | other priority
+p091	scenario	customize what happens when someone accesses a missing attribute of my module
+p092	keyword	pdb alias nested override internal commands
+p093	keyword	importlib.util.module_from_spec versus types.ModuleType
+p094	scenario	what should I return from __hash__ for an object with several fields
+p095	scenario	pad a number string with leading zeros but keep the minus sign in front
+p097	paraphrase	spreading the contents of one collection into a new list literal
+p098	scenario	can I replace a module's __dict__ entirely
+p101	keyword	mapping pattern match uses get() not __missing__
+p102	keyword	custom generic classes inherit typing.Generic __class_getitem__
+p103	paraphrase	are decimals typed in source code stored exactly
+p104	paraphrase	wrapping a function with another function at definition time using the at sign
+p105	keyword	hash() truncates __hash__ Py_ssize_t 32-bit builds
+p106	scenario	two instances with the same data are not equal by default
+p107	keyword	str.ljust fillchar width
+p108	scenario	why can I write square brackets after a class name like list[int]
+p109	scenario	why is [1,2] == (1,2) False
+p110	keyword	__index__ losslessly convert numeric object to integer bin hex oct
+p111	scenario	does isdigit return true for superscript numbers
+p112	paraphrase	is the three dots object truthy
+p113	scenario	how does python decide if my custom object is true in an if statement
+p114	scenario	stop pdb printing the breakpoint message when running a command list

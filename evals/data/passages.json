@@ -1,0 +1,577 @@
+[
+ {
+  "pid": "p000",
+  "topic": "types",
+  "passage": "When a class attribute reference (for class \"C\", say) would yield a class method object, it is transformed into an instance method object whose \"__self__\" attribute is \"C\". When it would yield a \"staticmethod\" object, it is transformed into the object wrapped by the static method object. See section Implementing Descriptors for another way in which attributes retrieved from a class may differ from those actually contained in its \"__dict__\"."
+ },
+ {
+  "pid": "p001",
+  "topic": "specialnames",
+  "passage": "Typical implementations create a new instance of the class by invoking the superclass\u2019s \"__new__()\" method using \"super().__new__(cls[, ...])\" with appropriate arguments and then modifying the newly created instance as necessary before returning it."
+ },
+ {
+  "pid": "p002",
+  "topic": "types",
+  "passage": "A *file object* represents an open file. Various shortcuts are available to create file objects: the \"open()\" built-in function, and also \"os.popen()\", \"os.fdopen()\", and the \"makefile()\" method of socket objects (and perhaps by other functions or methods provided by extension modules)."
+ },
+ {
+  "pid": "p003",
+  "topic": "subscriptions",
+  "passage": "2. Sequences. If the primary is a *sequence*, the expression list must evaluate to an \"int\" or a \"slice\" (as discussed in the following section). Examples of builtin sequence classes include the \"str\", \"list\" and \"tuple\" classes."
+ },
+ {
+  "pid": "p004",
+  "topic": "strings",
+  "passage": "One syntactic restriction not indicated by these productions is that whitespace is not allowed between the \"stringprefix\" or \"bytesprefix\" and the rest of the literal. The source character set is defined by the encoding declaration; it is UTF-8 if no encoding declaration is given in the source file; see section Encoding declarations."
+ },
+ {
+  "pid": "p005",
+  "topic": "operator-summary",
+  "passage": "Note that comparisons, membership tests, and identity tests, all have the same precedence and have a left-to-right chaining feature as described in the Comparisons section."
+ },
+ {
+  "pid": "p006",
+  "topic": "types",
+  "passage": "These represent finite ordered sets indexed by non-negative numbers. The built-in function \"len()\" returns the number of items of a sequence. When the length of a sequence is *n*, the index set contains the numbers 0, 1, \u2026, *n*-1. Item *i* of sequence *a* is selected by \"a[i]\". Some sequences, including built-in sequences, interpret negative subscripts by adding the sequence length. For example, \"a[-2]\" equals \"a[n-2]\", the second to last item of sequence a with length \"n\"."
+ },
+ {
+  "pid": "p007",
+  "topic": "compound",
+  "passage": "Execution of Python coroutines can be suspended and resumed at many points (see *coroutine*). \"await\" expressions, \"async for\" and \"async with\" can only be used in the body of a coroutine function."
+ },
+ {
+  "pid": "p008",
+  "topic": "typesmapping",
+  "passage": "If a subclass of dict defines a method \"__missing__()\" and *key* is not present, the \"d[key]\" operation calls that method with the key *key* as argument. The \"d[key]\" operation then returns or raises whatever is returned or raised by the \"__missing__(key)\" call. No other operations or methods invoke \"__missing__()\". If \"__missing__()\" is not defined, \"KeyError\" is raised. \"__missing__()\" must be a method; it cannot be an instance variable:"
+ },
+ {
+  "pid": "p009",
+  "topic": "debugger",
+  "passage": "Changed in version 3.3: Tab-completion via the \"readline\" module is available for commands and command arguments, e.g. the current global and local names are offered as arguments of the \"p\" command."
+ },
+ {
+  "pid": "p010",
+  "topic": "debugger",
+  "passage": "The current line in the current frame is indicated by \"->\". If an exception is being debugged, the line where the exception was originally raised or propagated is indicated by \">>\", if it differs from the current line."
+ },
+ {
+  "pid": "p011",
+  "topic": "specialnames",
+  "passage": "By default, the \"__hash__()\" values of str and bytes objects are \u201csalted\u201d with an unpredictable random value. Although they remain constant within an individual Python process, they are not predictable between repeated invocations of Python.This is intended to provide protection against a denial-of-service caused by carefully chosen inputs that exploit the worst case performance of a dict insertion, *O*(*n*^2) complexity. See http://ocert.org/advisories/ocert-2011-003.html for details.Changing hash values affects the iteration order of sets. Python has never made guarantees about this ordering (and it typically varies between 32-bit and 64-bit builds).See also \"PYTHONHASHSEED\"."
+ },
+ {
+  "pid": "p012",
+  "topic": "string-methods",
+  "passage": "When formatting a number (\"int\", \"float\", \"complex\", \"decimal.Decimal\" and subclasses) with the \"n\" type (ex: \"'{:n}'.format(1234)\"), the function temporarily sets the \"LC_CTYPE\" locale to the \"LC_NUMERIC\" locale to decode \"decimal_point\" and \"thousands_sep\" fields of \"localeconv()\" if they are non-ASCII or longer than 1 byte, and the \"LC_NUMERIC\" locale is different than the \"LC_CTYPE\" locale. This temporary change affects other threads."
+ },
+ {
+  "pid": "p013",
+  "topic": "typesseq",
+  "passage": "The advantage of the \"range\" type over a regular \"list\" or \"tuple\" is that a \"range\" object will always take the same (small) amount of memory, no matter the size of the range it represents (as it only stores the \"start\", \"stop\" and \"step\" values, calculating individual items and subranges as needed)."
+ },
+ {
+  "pid": "p014",
+  "topic": "specialnames",
+  "passage": "The buffer protocol provides a way for Python objects to expose efficient access to a low-level memory array. This protocol is implemented by builtin types such as \"bytes\" and \"memoryview\", and third-party libraries may define additional buffer types."
+ },
+ {
+  "pid": "p015",
+  "topic": "string-methods",
+  "passage": "Return a list of the words in the string, using *sep* as the delimiter string. If *maxsplit* is given, at most *maxsplit* splits are done (thus, the list will have at most \"maxsplit+1\" elements). If *maxsplit* is not specified or \"-1\", then there is no limit on the number of splits (all possible splits are made)."
+ },
+ {
+  "pid": "p016",
+  "topic": "types",
+  "passage": "User-defined method objects may be created when getting an attribute of a class (perhaps via an instance of that class), if that attribute is a user-defined function object or a \"classmethod\" object."
+ },
+ {
+  "pid": "p017",
+  "topic": "types",
+  "passage": "The line number and last instruction in the traceback may differ from the line number of its frame object if the exception occurred in a \"try\" statement with no matching except clause or with a \"finally\" clause."
+ },
+ {
+  "pid": "p018",
+  "topic": "compound",
+  "passage": "If the suite was exited for any reason other than an exception, the return value from \"__exit__()\" is ignored, and execution proceeds at the normal location for the kind of exit that was taken."
+ },
+ {
+  "pid": "p019",
+  "topic": "power",
+  "passage": "Raising \"0.0\" to a negative power results in a \"ZeroDivisionError\". Raising a negative number to a fractional power results in a \"complex\" number. (In earlier versions it raised a \"ValueError\".)"
+ },
+ {
+  "pid": "p020",
+  "topic": "typesseq",
+  "passage": "Changed in version 3.2: Implement the Sequence ABC. Support slicing and negative indices. Test \"int\" objects for membership in constant time instead of iterating through all items."
+ },
+ {
+  "pid": "p021",
+  "topic": "debugger",
+  "passage": "By default, Pdb sets a handler for the SIGINT signal (which is sent when the user presses \"Ctrl\"-\"C\" on the console) when you give a \"continue\" command. This allows you to break into the debugger again by pressing \"Ctrl\"-\"C\". If you want Pdb not to touch the SIGINT handler, set *nosigint* to true."
+ },
+ {
+  "pid": "p022",
+  "topic": "specialnames",
+  "passage": "The attribute \"__objclass__\" is interpreted by the \"inspect\" module as specifying the class where this object was defined (setting this appropriately can assist in runtime introspection of dynamic class attributes). For callables, it may indicate that an instance of the given type (or a subclass) is expected or required as the first positional argument (for example, CPython sets this attribute for unbound methods that are implemented in C)."
+ },
+ {
+  "pid": "p023",
+  "topic": "identifiers",
+  "passage": "The following identifiers are used as reserved words, or *keywords* of the language, and cannot be used as ordinary identifiers. They must be spelled exactly as written here:"
+ },
+ {
+  "pid": "p024",
+  "topic": "execmodel",
+  "passage": "* Expressions in annotation scopes cannot contain \"yield\", \"yield from\", \"await\", or \":=\" expressions. (These expressions are allowed in other scopes contained within the annotation scope.)"
+ },
+ {
+  "pid": "p025",
+  "topic": "specialnames",
+  "passage": "Called when a buffer is requested from *self* (for example, by the \"memoryview\" constructor). The *flags* argument is an integer representing the kind of buffer requested, affecting for example whether the returned buffer is read-only or writable. \"inspect.BufferFlags\" provides a convenient way to interpret the flags. The method must return a \"memoryview\" object."
+ },
+ {
+  "pid": "p026",
+  "topic": "objects",
+  "passage": "*Objects* are Python\u2019s abstraction for data. All data in a Python program is represented by objects or by relations between objects. (In a sense, and in conformance to Von Neumann\u2019s model of a \u201cstored program computer\u201d, code is also represented by objects.)"
+ },
+ {
+  "pid": "p027",
+  "topic": "specialnames",
+  "passage": "Called by bytes to compute a byte-string representation of an object. This should return a \"bytes\" object. The \"object\" class itself does not provide this method."
+ },
+ {
+  "pid": "p028",
+  "topic": "yield",
+  "passage": "Yield expressions and statements are only used when defining a *generator* function, and are only used in the body of the generator function. Using \"yield\" in a function definition is sufficient to cause that definition to create a generator function instead of a normal function."
+ },
+ {
+  "pid": "p029",
+  "topic": "compound",
+  "passage": "The descriptions below will include a description \u201cin simple terms\u201d of what a pattern does for illustration purposes (credits to Raymond Hettinger for a document that inspired most of the descriptions). Note that these descriptions are purely for illustration purposes and **may not** reflect the underlying implementation. Furthermore, they do not cover all valid forms."
+ },
+ {
+  "pid": "p030",
+  "topic": "typesseq",
+  "passage": "4. The \"reverse()\" method modifies the sequence in place for economy of space when reversing a large sequence. To remind users that it operates by side effect, it does not return the reversed sequence."
+ },
+ {
+  "pid": "p031",
+  "topic": "string-methods",
+  "passage": "A character is *whitespace* if in the Unicode character database (see \"unicodedata\"), either its general category is \"Zs\" (\u201cSeparator, space\u201d), or its bidirectional class is one of \"WS\", \"B\", or \"S\"."
+ },
+ {
+  "pid": "p032",
+  "topic": "execmodel",
+  "passage": "If the \"global\" statement occurs within a block, all uses of the names specified in the statement refer to the bindings of those names in the top-level namespace. Names are resolved in the top-level namespace by searching the global namespace, i.e. the namespace of the module containing the code block, and the builtins namespace, the namespace of the module \"builtins\". The global namespace is searched first. If the names are not found there, the builtins namespace is searched next. If the names are also not found in the builtins namespace, new variables are created in the global namespace. The global statement must precede all uses of the listed names."
+ },
+ {
+  "pid": "p033",
+  "topic": "string-methods",
+  "passage": "For performance reasons, the value of *errors* is not checked for validity unless an encoding error actually occurs, Python Development Mode is enabled or a debug build is used."
+ },
+ {
+  "pid": "p034",
+  "topic": "compound",
+  "passage": "If the evaluation of an expression in the header of an \"except\" clause raises an exception, the original search for a handler is canceled and a search starts for the new exception in the surrounding code and on the call stack (it is treated as if the entire \"try\" statement raised the exception)."
+ },
+ {
+  "pid": "p035",
+  "topic": "assignment",
+  "passage": "**PEP 484** - Type hints The proposal that added the \"typing\" module to provide a standard syntax for type annotations that can be used in static analysis tools and IDEs."
+ },
+ {
+  "pid": "p036",
+  "topic": "assignment",
+  "passage": "The name is rebound if it was already bound. This may cause the reference count for the object previously bound to the name to reach zero, causing the object to be deallocated and its destructor (if it has one) to be called."
+ },
+ {
+  "pid": "p037",
+  "topic": "specialnames",
+  "passage": "When using *type annotations*, it is often useful to *parameterize* a *generic type* using Python\u2019s square-brackets notation. For example, the annotation \"list[int]\" might be used to signify a \"list\" in which all the elements are of type \"int\"."
+ },
+ {
+  "pid": "p038",
+  "topic": "types",
+  "passage": "It is important to note that user-defined functions which are attributes of a class instance are not converted to bound methods; this *only* happens when the function is an attribute of the class."
+ },
+ {
+  "pid": "p039",
+  "topic": "compound",
+  "passage": "7. The context manager\u2019s \"__exit__()\" method is invoked. If an exception caused the suite to be exited, its type, value, and traceback are passed as arguments to \"__exit__()\". Otherwise, three \"None\" arguments are supplied."
+ },
+ {
+  "pid": "p040",
+  "topic": "debugger",
+  "passage": "Without argument, list all breaks, including for each breakpoint, the number of times that breakpoint has been hit, the current ignore count, and the associated condition if any."
+ },
+ {
+  "pid": "p041",
+  "topic": "specialnames",
+  "passage": "* If a \"dictionary\" is used to assign *__slots__*, the dictionary keys will be used as the slot names. The values of the dictionary can be used to provide per-attribute docstrings that will be recognised by \"inspect.getdoc()\" and displayed in the output of \"help()\"."
+ },
+ {
+  "pid": "p042",
+  "topic": "specialnames",
+  "passage": "For objects that don\u2019t define \"__contains__()\", the membership test first tries iteration via \"__iter__()\", then the old sequence iteration protocol via \"__getitem__()\", see this section in the language reference."
+ },
+ {
+  "pid": "p043",
+  "topic": "operator-summary",
+  "passage": "[1] While \"abs(x%y) < abs(y)\" is true mathematically, for floats it may not be true numerically due to roundoff. For example, and assuming a platform on which a Python float is an IEEE 754 double- precision number, in order that \"-1e-100 % 1e100\" have the same sign as \"1e100\", the computed result is \"-1e-100 + 1e100\", which is numerically exactly equal to \"1e100\". The function \"math.fmod()\" returns a result whose sign matches the sign of the first argument instead, and so returns \"-1e-100\" in this case. Which approach is more appropriate depends on the application."
+ },
+ {
+  "pid": "p044",
+  "topic": "types",
+  "passage": "Dictionaries preserve insertion order, meaning that keys will be produced in the same order they were added sequentially over the dictionary. Replacing an existing key does not change the order, however removing a key and re-inserting it will add it to the end instead of keeping its old place."
+ },
+ {
+  "pid": "p045",
+  "topic": "comparisons",
+  "passage": "The operators \"is\" and \"is not\" test for an object\u2019s identity: \"x is y\" is true if and only if *x* and *y* are the same object. An Object\u2019s identity is determined using the \"id()\" function. \"x is not y\" yields the inverse truth value. [4]"
+ },
+ {
+  "pid": "p046",
+  "topic": "string-methods",
+  "passage": "Strings also support two styles of string formatting, one providing a large degree of flexibility and customization (see \"str.format()\", Format String Syntax and Custom String Formatting) and the other based on C \"printf\" style formatting that handles a narrower range of types and is slightly harder to use correctly, but is often faster for the cases it can handle (printf-style String Formatting)."
+ },
+ {
+  "pid": "p047",
+  "topic": "compound",
+  "passage": "Also note that the semicolon binds tighter than the colon in this context, so that in the following example, either all or none of the \"print()\" calls are executed:"
+ },
+ {
+  "pid": "p048",
+  "topic": "identifiers",
+  "passage": "Within the ASCII range (U+0001..U+007F), the valid characters for identifiers include the uppercase and lowercase letters \"A\" through \"Z\", the underscore \"_\" and, except for the first character, the digits \"0\" through \"9\". Python 3.0 introduced additional characters from outside the ASCII range (see **PEP 3131**). For these characters, the classification uses the version of the Unicode Character Database as included in the \"unicodedata\" module."
+ },
+ {
+  "pid": "p049",
+  "topic": "typesseq",
+  "passage": "Ranges implement all of the common sequence operations except concatenation and repetition (due to the fact that range objects can only represent sequences that follow a strict pattern and repetition and concatenation will usually violate that pattern)."
+ },
+ {
+  "pid": "p050",
+  "topic": "strings",
+  "passage": "In triple-quoted literals, unescaped newlines and quotes are allowed (and are retained), except that three unescaped quotes in a row terminate the literal. (A \u201cquote\u201d is the character used to open the literal, i.e. either \"'\" or \"\"\".)"
+ },
+ {
+  "pid": "p051",
+  "topic": "operator-summary",
+  "passage": "The following table summarizes the operator precedence in Python, from highest precedence (most binding) to lowest precedence (least binding). Operators in the same box have the same precedence. Unless the syntax is explicitly given, operators are binary. Operators in the same box group left to right (except for exponentiation and conditional expressions, which group from right to left)."
+ },
+ {
+  "pid": "p052",
+  "topic": "types",
+  "passage": "When an instance method object is called, the underlying function (\"__func__\") is called, inserting the class instance (\"__self__\") in front of the argument list. For instance, when \"C\" is a class which contains a definition for a function \"f()\", and \"x\" is an instance of \"C\", calling \"x.f(1)\" is equivalent to calling \"C.f(x, 1)\"."
+ },
+ {
+  "pid": "p053",
+  "topic": "types",
+  "passage": "These represent complex numbers as a pair of machine-level double precision floating-point numbers. The same caveats apply as for floating-point numbers. The real and imaginary parts of a complex number \"z\" can be retrieved through the read-only attributes \"z.real\" and \"z.imag\"."
+ },
+ {
+  "pid": "p054",
+  "topic": "types",
+  "passage": "This feature requires storing column positions in code objects which may result in a small increase of disk usage of compiled Python files or interpreter memory usage. To avoid storing the extra information and/or deactivate printing the extra traceback information, the \"-X\" \"no_debug_ranges\" command line flag or the \"PYTHONNODEBUGRANGES\" environment variable can be used."
+ },
+ {
+  "pid": "p055",
+  "topic": "specialnames",
+  "passage": "This method differs from \"object.__repr__()\" in that there is no expectation that \"__str__()\" return a valid Python expression: a more convenient or concise representation can be used."
+ },
+ {
+  "pid": "p056",
+  "topic": "specialnames",
+  "passage": "For custom classes, implicit invocations of special methods are only guaranteed to work correctly if defined on an object\u2019s type, not in the object\u2019s instance dictionary. That behaviour is the reason why the following code raises an exception:"
+ },
+ {
+  "pid": "p057",
+  "topic": "assignment",
+  "passage": "* If the target is a subscription: The primary expression in the reference is evaluated. It should yield either a mutable sequence object (such as a list) or a mapping object (such as a dictionary). Next, the subscript expression is evaluated."
+ },
+ {
+  "pid": "p058",
+  "topic": "compound",
+  "passage": "An *asynchronous iterable* provides an \"__aiter__\" method that directly returns an *asynchronous iterator*, which can call asynchronous code in its \"__anext__\" method."
+ },
+ {
+  "pid": "p059",
+  "topic": "types",
+  "passage": "This type has a single value. There is a single object with this value. This object is accessed through the built-in name \"NotImplemented\". Numeric methods and rich comparison methods should return this value if they do not implement the operation for the operands provided. (The interpreter will then try the reflected operation, or some other fallback, depending on the operator.) It should not be evaluated in a boolean context."
+ },
+ {
+  "pid": "p060",
+  "topic": "compound",
+  "passage": "Compound statements contain (groups of) other statements; they affect or control the execution of those other statements in some way. In general, compound statements span multiple lines, although in simple incarnations a whole compound statement may be contained in one line."
+ },
+ {
+  "pid": "p061",
+  "topic": "comparisons",
+  "passage": "They define order comparison operators to mean subset and superset tests. Those relations do not define total orderings (for example, the two sets \"{1,2}\" and \"{2,3}\" are not equal, nor subsets of one another, nor supersets of one another). Accordingly, sets are not appropriate arguments for functions which depend on total ordering (for example, \"min()\", \"max()\", and \"sorted()\" produce undefined results given a list of sets as inputs)."
+ },
+ {
+  "pid": "p062",
+  "topic": "binary",
+  "passage": "The floor division operator, the modulo operator, and the \"divmod()\" function are not defined for complex numbers. Instead, convert to a floating-point number using the \"abs()\" function if appropriate."
+ },
+ {
+  "pid": "p063",
+  "topic": "atom-identifiers",
+  "passage": "More precisely, private names are transformed to a longer form before code is generated for them. If the transformed name is longer than 255 characters, implementation-defined truncation may happen."
+ },
+ {
+  "pid": "p064",
+  "topic": "types",
+  "passage": "Zero-width ranges, where \"start == end\", are allowed. Zero-width ranges are used for lines that are present in the source code, but have been eliminated by the *bytecode* compiler."
+ },
+ {
+  "pid": "p065",
+  "topic": "comparisons",
+  "passage": "* Binary sequences (instances of \"bytes\" or \"bytearray\") can be compared within and across their types. They compare lexicographically using the numeric values of their elements."
+ },
+ {
+  "pid": "p066",
+  "topic": "calls",
+  "passage": "When \"**expression\" is used, each key in this mapping must be a string. Each value from the mapping is assigned to the first formal parameter eligible for keyword assignment whose name is equal to the key. A key need not be a Python identifier (e.g. \"\"max-temp \u00b0F\"\" is acceptable, although it will not match any formal parameter that could be declared). If there is no match to a formal parameter the key-value pair is collected by the \"**\" parameter, if there is one, or if there is not, a \"TypeError\" exception is raised."
+ },
+ {
+  "pid": "p067",
+  "topic": "specialnames",
+  "passage": "This class object is the one that will be referenced by the zero- argument form of \"super()\". \"__class__\" is an implicit closure reference created by the compiler if any methods in a class body refer to either \"__class__\" or \"super\". This allows the zero argument form of \"super()\" to correctly identify the class being defined based on lexical scoping, while the class or instance that was used to make the current call is identified based on the first argument passed to the method."
+ },
+ {
+  "pid": "p068",
+  "topic": "debugger",
+  "passage": "Set a new *condition* for the breakpoint, an expression which must evaluate to true before the breakpoint is honored. If *condition* is absent, any existing condition is removed; i.e., the breakpoint is made unconditional."
+ },
+ {
+  "pid": "p069",
+  "topic": "comparisons",
+  "passage": "Comparisons can be chained arbitrarily, e.g., \"x < y <= z\" is equivalent to \"x < y and y <= z\", except that \"y\" is evaluated only once (but in both cases \"z\" is not evaluated at all when \"x < y\" is found to be false)."
+ },
+ {
+  "pid": "p070",
+  "topic": "string-methods",
+  "passage": "Return \"True\" if the string ends with the specified *suffix*, otherwise return \"False\". *suffix* can also be a tuple of suffixes to look for. With optional *start*, test beginning at that position. With optional *end*, stop comparing at that position."
+ },
+ {
+  "pid": "p071",
+  "topic": "import",
+  "passage": "The direct runtime semantics are the same as for any import statement: there is a standard module \"__future__\", described later, and it will be imported in the usual way at the time the future statement is executed."
+ },
+ {
+  "pid": "p072",
+  "topic": "specialnames",
+  "passage": "Keyword arguments which are given to a new class are passed to the parent class\u2019s \"__init_subclass__\". For compatibility with other classes using \"__init_subclass__\", one should take out the needed keyword arguments and pass the others over to the base class, as in:"
+ },
+ {
+  "pid": "p073",
+  "topic": "atom-literals",
+  "passage": "All literals correspond to immutable data types, and hence the object\u2019s identity is less important than its value. Multiple evaluations of literals with the same value (either the same occurrence in the program text or a different occurrence) may obtain the same object or a different object with the same value."
+ },
+ {
+  "pid": "p074",
+  "topic": "specialnames",
+  "passage": "This method may still be bypassed when looking up special methods as the result of implicit invocation via language syntax or built-in functions. See Special method lookup."
+ },
+ {
+  "pid": "p075",
+  "topic": "types",
+  "passage": "The objects \"sys.stdin\", \"sys.stdout\" and \"sys.stderr\" are initialized to file objects corresponding to the interpreter\u2019s standard input, output and error streams; they are all open in text mode and therefore follow the interface defined by the \"io.TextIOBase\" abstract class."
+ },
+ {
+  "pid": "p076",
+  "topic": "compound",
+  "passage": "* Else, the subpattern associated with the keyword pattern is matched against the subject\u2019s attribute value. If this fails, the class pattern fails; if this succeeds, the match proceeds to the next keyword."
+ },
+ {
+  "pid": "p077",
+  "topic": "identifiers",
+  "passage": "False await else import pass None break except in raise True class finally is return and continue for lambda try as def from nonlocal while assert del global not with async elif if or yield"
+ },
+ {
+  "pid": "p078",
+  "topic": "identifiers",
+  "passage": "A non-normative HTML file listing all valid identifier characters for Unicode 15.0.0 can be found at https://www.unicode.org/Public/15.0.0/ucd/DerivedCoreProperties.txt"
+ },
+ {
+  "pid": "p079",
+  "topic": "assignment",
+  "passage": "An augmented assignment statement like \"x += 1\" can be rewritten as \"x = x + 1\" to achieve a similar, but not exactly equal effect. In the augmented version, \"x\" is only evaluated once. Also, when possible, the actual operation is performed *in-place*, meaning that rather than creating a new object and assigning that to the target, the old object is modified instead."
+ },
+ {
+  "pid": "p080",
+  "topic": "string-methods",
+  "passage": "Return \"True\" if the string is a titlecased string and there is at least one character, for example uppercase characters may only follow uncased characters and lowercase characters only cased ones. Return \"False\" otherwise."
+ },
+ {
+  "pid": "p081",
+  "topic": "typesseq",
+  "passage": "Range objects implement the \"collections.abc.Sequence\" ABC, and provide features such as containment tests, element index lookup, slicing and support for negative indices (see Sequence Types \u2014 list, tuple, range):"
+ },
+ {
+  "pid": "p082",
+  "topic": "exprlists",
+  "passage": "A trailing comma is required only to create a one-item tuple, such as \"1,\"; it is optional in all other cases. A single expression without a trailing comma doesn\u2019t create a tuple, but rather yields the value of that expression. (To create an empty tuple, use an empty pair of parentheses: \"()\".)"
+ },
+ {
+  "pid": "p083",
+  "topic": "specialnames",
+  "passage": "By default, classes are constructed using \"type()\". The class body is executed in a new namespace and the class name is bound locally to the result of \"type(name, bases, namespace)\"."
+ },
+ {
+  "pid": "p084",
+  "topic": "compound",
+  "passage": "The \"with\" statement is used to wrap the execution of a block with methods defined by a context manager (see section With Statement Context Managers). This allows common \"try\"\u2026\"except\"\u2026\"finally\" usage patterns to be encapsulated for convenient reuse."
+ },
+ {
+  "pid": "p085",
+  "topic": "compound",
+  "passage": "Names in the target list are not deleted when the loop is finished, but if the sequence is empty, they will not have been assigned to at all by the loop. Hint: the built-in type \"range()\" represents immutable arithmetic sequences of integers. For instance, iterating \"range(3)\" successively yields 0, 1, and then 2."
+ },
+ {
+  "pid": "p086",
+  "topic": "bltin-ellipsis-object",
+  "passage": "This object is commonly used by slicing (see Slicings). It supports no special operations. There is exactly one ellipsis object, named \"Ellipsis\" (a built-in name). \"type(Ellipsis)()\" produces the \"Ellipsis\" singleton."
+ },
+ {
+  "pid": "p087",
+  "topic": "compound",
+  "passage": "[1] The exception is propagated to the invocation stack unless there is a \"finally\" clause which happens to raise another exception. That new exception causes the old one to be lost."
+ },
+ {
+  "pid": "p088",
+  "topic": "specialnames",
+  "passage": "A class that overrides \"__eq__()\" and does not define \"__hash__()\" will have its \"__hash__()\" implicitly set to \"None\". When the \"__hash__()\" method of a class is \"None\", instances of the class will raise an appropriate \"TypeError\" when a program attempts to retrieve their hash value, and will also be correctly identified as unhashable when checking \"isinstance(obj, collections.abc.Hashable)\"."
+ },
+ {
+  "pid": "p089",
+  "topic": "import",
+  "passage": "Code compiled by calls to the built-in functions \"exec()\" and \"compile()\" that occur in a module \"M\" containing a future statement will, by default, use the new syntax or semantics associated with the future statement. This can be controlled by optional arguments to \"compile()\" \u2014 see the documentation of that function for details."
+ },
+ {
+  "pid": "p090",
+  "topic": "typesmapping",
+  "passage": "Create a new dictionary with the merged keys and values of *d* and *other*, which must both be dictionaries. The values of *other* take priority when *d* and *other* share keys."
+ },
+ {
+  "pid": "p091",
+  "topic": "specialnames",
+  "passage": "Special names \"__getattr__\" and \"__dir__\" can be also used to customize access to module attributes. The \"__getattr__\" function at the module level should accept one argument which is the name of an attribute and return the computed value or raise an \"AttributeError\". If an attribute is not found on a module object through the normal lookup, i.e. \"object.__getattribute__()\", then \"__getattr__\" is searched in the module \"__dict__\" before raising an \"AttributeError\". If found, it is called with the attribute name and the result is returned."
+ },
+ {
+  "pid": "p092",
+  "topic": "debugger",
+  "passage": "Aliases may be nested and can contain anything that can be legally typed at the pdb prompt. Note that internal pdb commands *can* be overridden by aliases. Such a command is then hidden until the alias is removed. Aliasing is recursively applied to the first word of the command line; all other words in the line are left alone."
+ },
+ {
+  "pid": "p093",
+  "topic": "types",
+  "passage": "To create a module dynamically rather than using the import system, it\u2019s recommended to use \"importlib.util.module_from_spec()\", which will set the various import-controlled attributes to appropriate values. It\u2019s also possible to use the \"types.ModuleType\" constructor to create modules directly, but this technique is more error-prone, as most attributes must be manually set on the module object after it has been created when using this approach."
+ },
+ {
+  "pid": "p094",
+  "topic": "specialnames",
+  "passage": "Called by built-in function \"hash()\" and for operations on members of hashed collections including \"set\", \"frozenset\", and \"dict\". The \"__hash__()\" method should return an integer. The only required property is that objects which compare equal have the same hash value; it is advised to mix together the hash values of the components of the object that also play a part in comparison of objects by packing them into a tuple and hashing the tuple. Example:"
+ },
+ {
+  "pid": "p095",
+  "topic": "string-methods",
+  "passage": "Return a copy of the string left filled with ASCII \"'0'\" digits to make a string of length *width*. A leading sign prefix (\"'+'\"/\"'-'\") is handled by inserting the padding *after* the sign character rather than before. The original string is returned if *width* is less than or equal to \"len(s)\"."
+ },
+ {
+  "pid": "p096",
+  "topic": "debugger",
+  "passage": "at the location you want to break into the debugger, and then run the program. You can then step through the code following this statement, and continue running without the debugger using the \"continue\" command."
+ },
+ {
+  "pid": "p097",
+  "topic": "exprlists",
+  "passage": "An asterisk \"*\" denotes *iterable unpacking*. Its operand must be an *iterable*. The iterable is expanded into a sequence of items, which are included in the new tuple, list, or set, at the site of the unpacking."
+ },
+ {
+  "pid": "p098",
+  "topic": "typesmodules",
+  "passage": "A special attribute of every module is \"__dict__\". This is the dictionary containing the module\u2019s symbol table. Modifying this dictionary will actually change the module\u2019s symbol table, but direct assignment to the \"__dict__\" attribute is not possible (you can write \"m.__dict__['a'] = 1\", which defines \"m.a\" to be \"1\", but you can\u2019t write \"m.__dict__ = {}\"). Modifying \"__dict__\" directly is not recommended."
+ },
+ {
+  "pid": "p099",
+  "topic": "slicings",
+  "passage": "A slicing selects a range of items in a sequence object (e.g., a string, tuple or list). Slicings may be used as expressions or as targets in assignment or \"del\" statements. The syntax for a slicing:"
+ },
+ {
+  "pid": "p100",
+  "topic": "typesseq",
+  "passage": "The operations in the following table are defined on mutable sequence types. The \"collections.abc.MutableSequence\" ABC is provided to make it easier to correctly implement these operations on custom sequence types."
+ },
+ {
+  "pid": "p101",
+  "topic": "compound",
+  "passage": "Key-value pairs are matched using the two-argument form of the mapping subject\u2019s \"get()\" method. Matched key-value pairs must already be present in the mapping, and not created on-the-fly via \"__missing__()\" or \"__getitem__()\"."
+ },
+ {
+  "pid": "p102",
+  "topic": "specialnames",
+  "passage": "To implement custom generic classes that can be parameterized at runtime and understood by static type-checkers, users should either inherit from a standard library class that already implements \"__class_getitem__()\", or inherit from \"typing.Generic\", which has its own implementation of \"__class_getitem__()\"."
+ },
+ {
+  "pid": "p103",
+  "topic": "atom-literals",
+  "passage": "Evaluation of a literal yields an object of the given type (string, bytes, integer, floating-point number, complex number) with the given value. The value may be approximated in the case of floating-point and imaginary (complex) literals. See section Literals for details."
+ },
+ {
+  "pid": "p104",
+  "topic": "compound",
+  "passage": "A function definition may be wrapped by one or more *decorator* expressions. Decorator expressions are evaluated when the function is defined, in the scope that contains the function definition. The result must be a callable, which is invoked with the function object as the only argument. The returned value is bound to the function name instead of the function object. Multiple decorators are applied in nested fashion. For example, the following code"
+ },
+ {
+  "pid": "p105",
+  "topic": "specialnames",
+  "passage": "\"hash()\" truncates the value returned from an object\u2019s custom \"__hash__()\" method to the size of a \"Py_ssize_t\". This is typically 8 bytes on 64-bit builds and 4 bytes on 32-bit builds. If an object\u2019s \"__hash__()\" must interoperate on builds of different bit sizes, be sure to check the width on all supported builds. An easy way to do this is with \"python -c \"import sys; print(sys.hash_info.width)\"\"."
+ },
+ {
+  "pid": "p106",
+  "topic": "comparisons",
+  "passage": "The default behavior for equality comparison (\"==\" and \"!=\") is based on the identity of the objects. Hence, equality comparison of instances with the same identity results in equality, and equality comparison of instances with different identities results in inequality. A motivation for this default behavior is the desire that all objects should be reflexive (i.e. \"x is y\" implies \"x == y\")."
+ },
+ {
+  "pid": "p107",
+  "topic": "string-methods",
+  "passage": "Return the string left justified in a string of length *width*. Padding is done using the specified *fillchar* (default is an ASCII space). The original string is returned if *width* is less than or equal to \"len(s)\"."
+ },
+ {
+  "pid": "p108",
+  "topic": "specialnames",
+  "passage": "Usually, the subscription of an object using square brackets will call the \"__getitem__()\" instance method defined on the object\u2019s class. However, if the object being subscribed is itself a class, the class method \"__class_getitem__()\" may be called instead. \"__class_getitem__()\" should return a GenericAlias object if it is properly defined."
+ },
+ {
+  "pid": "p109",
+  "topic": "comparisons",
+  "passage": "* For two collections to compare equal, they must be of the same type, have the same length, and each pair of corresponding elements must compare equal (for example, \"[1,2] == (1,2)\" is false because the type is not the same)."
+ },
+ {
+  "pid": "p110",
+  "topic": "specialnames",
+  "passage": "Called to implement \"operator.index()\", and whenever Python needs to losslessly convert the numeric object to an integer object (such as in slicing, or in the built-in \"bin()\", \"hex()\" and \"oct()\" functions). Presence of this method indicates that the numeric object is an integer type. Must return an integer."
+ },
+ {
+  "pid": "p111",
+  "topic": "string-methods",
+  "passage": "Return \"True\" if all characters in the string are digits and there is at least one character, \"False\" otherwise. Digits include decimal characters and digits that need special handling, such as the compatibility superscript digits. This covers digits which cannot be used to form numbers in base 10, like the Kharosthi numbers. Formally, a digit is a character that has the property value Numeric_Type=Digit or Numeric_Type=Decimal."
+ },
+ {
+  "pid": "p112",
+  "topic": "types",
+  "passage": "This type has a single value. There is a single object with this value. This object is accessed through the literal \"...\" or the built- in name \"Ellipsis\". Its truth value is true."
+ },
+ {
+  "pid": "p113",
+  "topic": "specialnames",
+  "passage": "Called to implement truth value testing and the built-in operation \"bool()\"; should return \"False\" or \"True\". When this method is not defined, \"__len__()\" is called, if it is defined, and the object is considered true if its result is nonzero. If a class defines neither \"__len__()\" nor \"__bool__()\" (which is true of the \"object\" class itself), all its instances are considered true."
+ },
+ {
+  "pid": "p114",
+  "topic": "debugger",
+  "passage": "If you use the \"silent\" command in the command list, the usual message about stopping at a breakpoint is not printed. This may be desirable for breakpoints that are to print a specific message and then continue. If none of the other commands print anything, you see no sign that the breakpoint was reached."
+ }
+]
