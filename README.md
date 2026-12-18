@@ -1,5 +1,7 @@
 # Groundtruth: proving whether a retrieval change helped
 
+*Built with Claude, Anthropic's AI assistant, which wrote the code, the tests and this README.*
+
 Average recall@10 is 0.87, which hides the real story: the system finds every keyword question and misses most paraphrased ones.
 
 | question type | recall@1 | recall@10 | recall in a 4,000 character budget |
