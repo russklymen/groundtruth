@@ -17,7 +17,7 @@ Full comparison of 24 configurations: [evals/results/report.md](evals/results/re
 - **"Dense" here is not a neural embedding model.** It is LSA over character n-grams, which runs offline. It matches word shapes more than meaning, which is the likely reason paraphrases fail.
 - **The "reranker" is a small lexical formula**, not a cross-encoder.
 - The generation layer (faithfulness, answer relevance) is not built. It needs an API key.
-- The GitHub workflow is written but has never run. The gate itself is tested locally.
+- The GitHub workflow runs the tests and the gate on every push to main and every pull request. It has passed on the first version. It has not yet blocked a real pull request; that is only tested in the test suite.
 
 ## The corpus
 
